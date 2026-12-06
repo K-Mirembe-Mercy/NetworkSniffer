@@ -1,6 +1,6 @@
-# CodeAlpha_NetworkSniffer
+# NetworkSniffer
 
-A network packet sniffer in Python, built with [scapy](https://scapy.net/) for the **CodeAlpha Cyber Security Internship (Task 1)**.
+A network packet sniffer in Python, built with [scapy](https://scapy.net/) 
 It captures live traffic or replays a `.pcap` file, decodes every layer, shows source/destination IPs, protocols, ports and payloads, and **flags risky behaviour** (cleartext HTTP, credentials in plain text, port scans, ARP spoofing).
 
 > **Use only on networks you own or have written permission to monitor.** Capturing other people's traffic is illegal in most countries.
@@ -19,7 +19,7 @@ It captures live traffic or replays a `.pcap` file, decodes every layer, shows s
 
 ## Project structure
 ```
-CodeAlpha_NetworkSniffer/
+NetworkSniffer/
 ├── sniffer.py                    # command-line entry point
 ├── snifferlib/
 │   ├── parser.py                 # packet -> record (layers, HTTP/TLS/DNS, redaction)
